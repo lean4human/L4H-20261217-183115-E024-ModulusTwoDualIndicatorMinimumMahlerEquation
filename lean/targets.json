@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "690d254ce084b6ed8d58b37746ab3853c1ac42fae0a455f9abc90e00cba30718",
-      "source": {
-        "revision": "e0694572fcad91174ddf119768f68578764c8a25",
-        "path": "README.md",
-        "sha256": "252b4c54284c231e4b1b040b4e4b416a0e68a8561492e57035c88721d7a49bc3",
-        "authors": [
-          "Yubo Ding"
-        ],
-        "locator": "Section 13, Question 5, the minimum-equation clause for the modulus-two dual indicator series, page 41.",
-        "prior_credit": "Yubo Ding posed the question and defined the sequence. The pinned Trureturing development supplies the signed-minor operator and the proof of minimality."
-      },
       "reading": {
         "en": {
           "statement": "Prove that the least order of a homogeneous scalar 2-Mahler equation for the fixed series $F(x)=\\sum_{n\\ge0} b_2(n)x^n$ is five. In $\\mathbb{Q}[[x]]$, a relation has order $k$ if it has the form\n\n$$\n\\sum_{i=0}^{k} p_i(x) F(x^{2^i})=0,\\qquad\np_i\\in\\mathbb Q[x],\\quad p_k\\ne 0.\n$$\n\nUse the following polynomial matrix and row to specify an operator of order five.\n\n$$\nM(t)=\\begin{pmatrix}\n1&2t^3&0&2t^3&-2t\\\\\n1&1&0&t&0\\\\\n-1&0&1+t+t^2&0&2t+2t^2\\\\\n0&t&0&0&0\\\\\n0&t^2&0&t^2&0\n\\end{pmatrix},\n\\qquad a(t)=(0,t,t,t,2t).\n$$\n\nForm a six-by-five matrix $R(x)$ whose rows are indexed from zero and given by\n\n$$\nR_i(x)=a(x^{2^i})\\prod_{j=i}^{4}M(x^{2^j}),\\qquad 0\\le i\\le 5.\n$$\n\nThe product is in increasing order of $j$ from left to right and is the identity for $i=5$. Let $R_{\\widehat{i}}(x)$ be $R(x)$ with row $i$ deleted, with the other rows in their original order. Set $c_i(x)=(-1)^i\\det R_{\\widehat{i}}(x)$. Prove that $c_5\\ne 0$ and that these coefficients give the equation\n\n$$\n\\sum_{i=0}^{5} c_i(x) F(x^{2^i})=0.\n$$",
@@ -35,7 +23,43 @@
           "title": "Ding 的模二对偶指示序列生成函数的最低阶 Mahler 方程",
           "value": "给出这一生成函数的确切算子，并验证其任一齐次标量二进 Mahler 方程的阶均至少为五。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The initial indices zero and one and the competing order zero are included. The empty observation product is the output row.",
+        "correspondence": {
+          "conclusion": "The proposed result exhibits an order-5 equation and states minimality.",
+          "correspondence": "The recursion, coefficient cast, adjugate formula, relation, and least element encode the displayed formulas.",
+          "definitions": "Natural indices, rational formal power series, substitutions by powers of two, and signed cofactors match the frozen manuscript.",
+          "hypotheses": "Fix the named series and interpret minimal as least order of a scalar homogeneous equation.",
+          "reviewer": "site-review-BXCGr6J77CpTdz2Cs4T4G_785lpLZmpMDuUtL9EI7ZQ",
+          "scope": "One named series and its scalar equation in Question 5.",
+          "source_statement": "Ding’s Question 5 on page 41 asks for a least order equation for the modulus-two dual indicator series. The defining recurrence is on page 34."
+        },
+        "dependencies": "Mathlib is used in the frozen target. The pinned Trureturing development is cited as a separate solution.",
+        "domains": "Natural indices and rational coefficients. The competing order ranges over the naturals.",
+        "evidence": {
+          "audit_sha256": "2495df07e6f95779e4f01a2197afe744632206d4246209510e7edafb29baf07f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "45e8e63ac0d5dd0c8f52f0f227c2e01b2a1bee0f3e830087c9f2bb090f4711a8"
+        },
+        "nonvacuity": "The recurrence produces values from smaller indices, and the stated operator supplies a concrete witness.",
+        "preparer": "site-publication-e0694572fcad91174ddf119768f68578764c8a25",
+        "reviewer": "site-review-BXCGr6J77CpTdz2Cs4T4G_785lpLZmpMDuUtL9EI7ZQ",
+        "source_sha256": "252b4c54284c231e4b1b040b4e4b416a0e68a8561492e57035c88721d7a49bc3",
+        "target_digest": "690d254ce084b6ed8d58b37746ab3853c1ac42fae0a455f9abc90e00cba30718"
+      },
+      "source": {
+        "authors": [
+          "Yubo Ding"
+        ],
+        "locator": "Section 13, Question 5, the minimum-equation clause for the modulus-two dual indicator series, page 41.",
+        "path": "README.md",
+        "prior_credit": "Yubo Ding posed the question and defined the sequence. The pinned Trureturing development supplies the signed-minor operator and the proof of minimality.",
+        "revision": "e0694572fcad91174ddf119768f68578764c8a25",
+        "sha256": "252b4c54284c231e4b1b040b4e4b416a0e68a8561492e57035c88721d7a49bc3"
+      },
+      "state": "ready",
+      "target_digest": "690d254ce084b6ed8d58b37746ab3853c1ac42fae0a455f9abc90e00cba30718"
     }
   }
 }
