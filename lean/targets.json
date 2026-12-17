@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-183115-E024-ModulusTwoDualIndicatorMinimumMahlerEquation",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "690d254ce084b6ed8d58b37746ab3853c1ac42fae0a455f9abc90e00cba30718",
+      "source": {
+        "revision": "e0694572fcad91174ddf119768f68578764c8a25",
+        "path": "README.md",
+        "sha256": "252b4c54284c231e4b1b040b4e4b416a0e68a8561492e57035c88721d7a49bc3",
+        "authors": [
+          "Yubo Ding"
+        ],
+        "locator": "Section 13, Question 5, the minimum-equation clause for the modulus-two dual indicator series, page 41.",
+        "prior_credit": "Yubo Ding posed the question and defined the sequence. The pinned Trureturing development supplies the signed-minor operator and the proof of minimality."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove that the least order of a homogeneous scalar 2-Mahler equation for the fixed series $F(x)=\\sum_{n\\ge0} b_2(n)x^n$ is five. In $\\mathbb{Q}[[x]]$, a relation has order $k$ if it has the form\n\n$$\n\\sum_{i=0}^{k} p_i(x) F(x^{2^i})=0,\\qquad\np_i\\in\\mathbb Q[x],\\quad p_k\\ne 0.\n$$\n\nUse the following polynomial matrix and row to specify an operator of order five.\n\n$$\nM(t)=\\begin{pmatrix}\n1&2t^3&0&2t^3&-2t\\\\\n1&1&0&t&0\\\\\n-1&0&1+t+t^2&0&2t+2t^2\\\\\n0&t&0&0&0\\\\\n0&t^2&0&t^2&0\n\\end{pmatrix},\n\\qquad a(t)=(0,t,t,t,2t).\n$$\n\nForm a six-by-five matrix $R(x)$ whose rows are indexed from zero and given by\n\n$$\nR_i(x)=a(x^{2^i})\\prod_{j=i}^{4}M(x^{2^j}),\\qquad 0\\le i\\le 5.\n$$\n\nThe product is in increasing order of $j$ from left to right and is the identity for $i=5$. Let $R_{\\widehat{i}}(x)$ be $R(x)$ with row $i$ deleted, with the other rows in their original order. Set $c_i(x)=(-1)^i\\det R_{\\widehat{i}}(x)$. Prove that $c_5\\ne 0$ and that these coefficients give the equation\n\n$$\n\\sum_{i=0}^{5} c_i(x) F(x^{2^i})=0.\n$$",
+          "title": "The minimum Mahler equation for Ding’s modulus-two dual indicator series",
+          "value": "Record the exact operator and certify that every homogeneous scalar Mahler equation in base two for this generating series has order at least five."
+        },
+        "zh": {
+          "statement": "证明给定级数 $F(x)=\\sum_{n\\ge0} b_2(n)x^n$ 的齐次标量 2-Mahler 方程的最低阶为五。在 $\\mathbb{Q}[[x]]$ 中，$k$ 阶关系指形如\n\n$$\n\\sum_{i=0}^{k} p_i(x) F(x^{2^i})=0,\\qquad\np_i\\in\\mathbb Q[x],\\quad p_k\\ne 0.\n$$\n\n的等式。用以下多项式矩阵和行向量给出一个五阶算子。\n\n$$\nM(t)=\\begin{pmatrix}\n1&2t^3&0&2t^3&-2t\\\\\n1&1&0&t&0\\\\\n-1&0&1+t+t^2&0&2t+2t^2\\\\\n0&t&0&0&0\\\\\n0&t^2&0&t^2&0\n\\end{pmatrix},\n\\qquad a(t)=(0,t,t,t,2t).\n$$\n\n构造六行五列矩阵 $R(x)$，行从零开始编号，各行为\n\n$$\nR_i(x)=a(x^{2^i})\\prod_{j=i}^{4}M(x^{2^j}),\\qquad 0\\le i\\le 5.\n$$\n\n矩阵乘积按 $j$ 递增的顺序从左到右排列。$i=5$ 时，空积为单位矩阵。记 $R_{\\widehat{i}}(x)$ 为从 $R(x)$ 删去第 $i$ 行并保留其余各行原有次序得到的矩阵。令 $c_i(x)=(-1)^i\\det R_{\\widehat{i}}(x)$。证明 $c_5\\ne 0$，且这些系数满足\n\n$$\n\\sum_{i=0}^{5} c_i(x) F(x^{2^i})=0.\n$$",
+          "title": "Ding 的模二对偶指示序列生成函数的最低阶 Mahler 方程",
+          "value": "给出这一生成函数的确切算子，并验证其任一齐次标量二进 Mahler 方程的阶均至少为五。"
+        }
+      }
+    }
+  }
 }
